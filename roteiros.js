@@ -1,4 +1,4 @@
-const ROTEIRO_PGE = [
+window.ROTEIRO_PGE = [
   {
     "id": "pge_1",
     "Secao": "PGE",
@@ -418,7 +418,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_33",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Casa dos operadores a ser demolida",
     "Pergunta": "N° de Banheiros",
     "TipoInput": "radio",
@@ -431,7 +431,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_34",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Casa dos operadores a ser demolida",
     "Pergunta": "Cozinha/Copa",
     "TipoInput": "radio",
@@ -444,7 +444,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_35",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Casa dos operadores a ser demolida",
     "Pergunta": "Laboratório",
     "TipoInput": "radio",
@@ -457,7 +457,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_36",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Casa dos operadores a ser demolida",
     "Pergunta": "Situação de uso da unidade",
     "TipoInput": "radio",
@@ -470,7 +470,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_37",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Casa dos operadores a ser demolida",
     "Pergunta": "Possui trat. de efluente instalado?",
     "TipoInput": "radio",
@@ -483,7 +483,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_38",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Casa dos operadores a ser demolida",
     "Pergunta": "Tipo de tratamento",
     "TipoInput": "radio",
@@ -496,7 +496,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_39",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Casa dos operadores a ser demolida",
     "Pergunta": "Foto biodigestor",
     "TipoInput": "file",
@@ -509,7 +509,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_40",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Casa dos operadores a ser demolida",
     "Pergunta": "Situação do  sistema de tramento",
     "TipoInput": "radio",
@@ -522,7 +522,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_41",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Nova base dos operadores - Casa em reforma",
     "Pergunta": "N° de Banheiros",
     "TipoInput": "radio",
@@ -535,7 +535,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_42",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Nova base dos operadores - Casa em reforma",
     "Pergunta": "Cozinha/Copa",
     "TipoInput": "radio",
@@ -548,7 +548,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_43",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Nova base dos operadores - Casa em reforma",
     "Pergunta": "Laboratório",
     "TipoInput": "radio",
@@ -561,7 +561,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_44",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Nova base dos operadores - Casa em reforma",
     "Pergunta": "Situação de uso da unidade",
     "TipoInput": "radio",
@@ -574,7 +574,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_45",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Nova base dos operadores - Casa em reforma",
     "Pergunta": "Possui trat. de efluente instalado?",
     "TipoInput": "radio",
@@ -587,7 +587,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_46",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Nova base dos operadores - Casa em reforma",
     "Pergunta": "Tipo de tratamento",
     "TipoInput": "radio",
@@ -600,7 +600,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_47",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Nova base dos operadores - Casa em reforma",
     "Pergunta": "Foto biodigestor",
     "TipoInput": "file",
@@ -613,7 +613,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_48",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Nova base dos operadores - Casa em reforma",
     "Pergunta": "Situação do  sistema de tramento",
     "TipoInput": "radio",
@@ -626,7 +626,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_49",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Banheiro casinha",
     "Pergunta": "N° de Banheiros",
     "TipoInput": "radio",
@@ -639,7 +639,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_50",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Banheiro casinha",
     "Pergunta": "Cozinha/Copa",
     "TipoInput": "radio",
@@ -652,7 +652,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_51",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Banheiro casinha",
     "Pergunta": "Laboratório",
     "TipoInput": "radio",
@@ -665,7 +665,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_52",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Banheiro casinha",
     "Pergunta": "Situação de uso da unidade",
     "TipoInput": "radio",
@@ -678,7 +678,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_53",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Banheiro casinha",
     "Pergunta": "Possui trat. de efluente instalado?",
     "TipoInput": "radio",
@@ -691,7 +691,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_54",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Banheiro casinha",
     "Pergunta": "Tipo de tratamento",
     "TipoInput": "radio",
@@ -704,7 +704,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_55",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Banheiro casinha",
     "Pergunta": "Foto biodigestor",
     "TipoInput": "file",
@@ -717,7 +717,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_56",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Banheiro casinha",
     "Pergunta": "Situação do  sistema de tramento",
     "TipoInput": "radio",
@@ -730,7 +730,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_57",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Prédio do Laboratório",
     "Pergunta": "N° de Banheiros",
     "TipoInput": "radio",
@@ -743,7 +743,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_58",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Prédio do Laboratório",
     "Pergunta": "Cozinha/Copa",
     "TipoInput": "radio",
@@ -756,7 +756,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_59",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Prédio do Laboratório",
     "Pergunta": "Laboratório",
     "TipoInput": "radio",
@@ -769,7 +769,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_60",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Prédio do Laboratório",
     "Pergunta": "Situação de uso da unidade",
     "TipoInput": "radio",
@@ -782,7 +782,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_61",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Prédio do Laboratório",
     "Pergunta": "Possui trat. de efluente instalado?",
     "TipoInput": "radio",
@@ -795,7 +795,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_62",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Prédio do Laboratório",
     "Pergunta": "Tipo de tratamento",
     "TipoInput": "radio",
@@ -808,7 +808,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_63",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Prédio do Laboratório",
     "Pergunta": "Foto biodigestor",
     "TipoInput": "file",
@@ -821,7 +821,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_64",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Prédio do Laboratório",
     "Pergunta": "Situação do  sistema de tramento",
     "TipoInput": "radio",
@@ -834,7 +834,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_65",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Nova Guarita",
     "Pergunta": "N° de Banheiros",
     "TipoInput": "radio",
@@ -847,7 +847,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_66",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Nova Guarita",
     "Pergunta": "Cozinha/Copa",
     "TipoInput": "radio",
@@ -860,7 +860,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_67",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Nova Guarita",
     "Pergunta": "Laboratório",
     "TipoInput": "radio",
@@ -873,7 +873,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_68",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Nova Guarita",
     "Pergunta": "Situação de uso da unidade",
     "TipoInput": "radio",
@@ -886,7 +886,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_69",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Nova Guarita",
     "Pergunta": "Possui trat. de efluente instalado?",
     "TipoInput": "radio",
@@ -899,7 +899,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_70",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Nova Guarita",
     "Pergunta": "Tipo de tratamento",
     "TipoInput": "radio",
@@ -912,7 +912,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_71",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Nova Guarita",
     "Pergunta": "Foto biodigestor",
     "TipoInput": "file",
@@ -925,7 +925,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_72",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Nova Guarita",
     "Pergunta": "Situação do  sistema de tramento",
     "TipoInput": "radio",
@@ -938,7 +938,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_73",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Guarita",
     "Pergunta": "N° de Banheiros",
     "TipoInput": "radio",
@@ -951,7 +951,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_74",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Guarita",
     "Pergunta": "Cozinha/Copa",
     "TipoInput": "radio",
@@ -964,7 +964,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_75",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Guarita",
     "Pergunta": "Laboratório",
     "TipoInput": "radio",
@@ -977,7 +977,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_76",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Guarita",
     "Pergunta": "Situação de uso da unidade",
     "TipoInput": "radio",
@@ -990,7 +990,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_77",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Guarita",
     "Pergunta": "Possui trat. de efluente instalado?",
     "TipoInput": "radio",
@@ -1003,7 +1003,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_78",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Guarita",
     "Pergunta": "Tipo de tratamento",
     "TipoInput": "radio",
@@ -1016,7 +1016,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_79",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Guarita",
     "Pergunta": "Foto biodigestor",
     "TipoInput": "file",
@@ -1029,7 +1029,7 @@ const ROTEIRO_PGE = [
   {
     "id": "pge_80",
     "Secao": "PGE",
-    "Local": "Rio D' Ouro",
+    "Local": "Rio D'Ouro",
     "Sublocal": "Guarita",
     "Pergunta": "Situação do  sistema de tramento",
     "TipoInput": "radio",
@@ -3744,11 +3744,11 @@ const ROTEIRO_PGE = [
     "ImagemApoio": ""
   }
 ];
-const ROTEIRO_GERAL = [
+window.ROTEIRO_GERAL = [
   {
     "id": "1",
     "Secao": "Geral",
-    "Pergunta": "Há presença ou vestígios da presença de animais domésticos na unidade?",
+    "Pergunta": "1. Há presença ou vestígios da presença de animais domésticos na unidade?",
     "TipoInput": "radio",
     "Opcoes": "Sim;Não",
     "Condicao": "",
@@ -3760,7 +3760,7 @@ const ROTEIRO_GERAL = [
   {
     "id": "2",
     "Secao": "Geral",
-    "Pergunta": "Anexe evidências da presença de animais domésticos (potes de água, cama, o animal)",
+    "Pergunta": "1.1. Anexe evidências da presença de animais domésticos (potes de água, cama, o animal)",
     "TipoInput": "file",
     "Opcoes": "",
     "Condicao": "Sim",
@@ -3772,7 +3772,7 @@ const ROTEIRO_GERAL = [
   {
     "id": "3",
     "Secao": "Geral",
-    "Pergunta": "Houve ocorrência de algum acidente ambiental na unidade no período avaliado?",
+    "Pergunta": "2. Houve ocorrência de algum acidente ambiental na unidade no período avaliado?",
     "TipoInput": "radio",
     "Opcoes": "Sim;Não",
     "Condicao": "",
@@ -3782,33 +3782,9 @@ const ROTEIRO_GERAL = [
     "Sublocal": ""
   },
   {
-    "id": "4",
-    "Secao": "Geral",
-    "Pergunta": "Anexe evidências do acidente ocorrido",
-    "TipoInput": "file",
-    "Opcoes": "",
-    "Condicao": "Sim",
-    "Pai": "3",
-    "ImagemApoio": "",
-    "Local": "",
-    "Sublocal": ""
-  },
-  {
-    "id": "5",
-    "Secao": "Geral",
-    "Pergunta": "descrição do acidente ocorrido",
-    "TipoInput": "textarea",
-    "Opcoes": "",
-    "Condicao": "Sim",
-    "Pai": "3",
-    "ImagemApoio": "",
-    "Local": "",
-    "Sublocal": ""
-  },
-  {
     "id": "6",
     "Secao": "Geral",
-    "Pergunta": "Faltam placas educativas e de identificação do manancial na unidade ou necessitando de substituição?",
+    "Pergunta": "3. Há placas educativas e de identificação do manancial na unidade?",
     "TipoInput": "radio",
     "Opcoes": "Sim;Não",
     "Condicao": "",
@@ -3820,19 +3796,7 @@ const ROTEIRO_GERAL = [
   {
     "id": "7",
     "Secao": "Geral",
-    "Pergunta": "Nº de placas faltantes",
-    "TipoInput": "number",
-    "Opcoes": "",
-    "Condicao": "Sim",
-    "Pai": "6",
-    "ImagemApoio": "",
-    "Local": "",
-    "Sublocal": ""
-  },
-  {
-    "id": "8",
-    "Secao": "Geral",
-    "Pergunta": "Em quais locais?",
+    "Pergunta": "3.1. Nº de placas identificadas",
     "TipoInput": "textarea",
     "Opcoes": "",
     "Condicao": "Sim",
@@ -3844,10 +3808,10 @@ const ROTEIRO_GERAL = [
   {
     "id": "9",
     "Secao": "Geral",
-    "Pergunta": "Anexe fotos das placas",
+    "Pergunta": "3.2. Fotos das placas identificadas",
     "TipoInput": "file",
     "Opcoes": "",
-    "Condicao": "Não",
+    "Condicao": "Sim",
     "Pai": "6",
     "ImagemApoio": "",
     "Local": "",
@@ -3856,11 +3820,11 @@ const ROTEIRO_GERAL = [
   {
     "id": "10",
     "Secao": "Geral",
-    "Pergunta": "Foi verificada introdução ou plantação de espécie exótica de flora? Ex.: Limão, Mamão, Manga, Banana...",
+    "Pergunta": "4. Foi verificada introdução ou plantação de espécie exótica de flora? Ex.: Limão, Mamão, Manga, Banana...",
     "TipoInput": "radio",
     "Opcoes": "Sim;Não",
-    "Condicao": "Sim",
-    "Pai": "9",
+    "Condicao": "",
+    "Pai": "",
     "ImagemApoio": "",
     "Local": "",
     "Sublocal": ""
@@ -3868,21 +3832,21 @@ const ROTEIRO_GERAL = [
   {
     "id": "11",
     "Secao": "Geral",
-    "Pergunta": "Evidência fotográfica:",
+    "Pergunta": "4.1 Foto de plantação exótica:",
     "TipoInput": "file",
     "Opcoes": "",
     "Condicao": "Sim",
-    "Pai": "9",
+    "Pai": "10",
     "ImagemApoio": "",
     "Local": "",
     "Sublocal": ""
   },
   {
     "id": "12",
-    "Secao": "Geral",
-    "Pergunta": "Há utilização de equipamentos que consumam combustíveis fósseis?",
-    "TipoInput": "radio",
-    "Opcoes": "Sim;Não",
+    "Secao": "Energia",
+    "Pergunta": "5. Qual a principal fonte de energia elétrica da unidade?",
+    "TipoInput": "checkboxGroup",
+    "Opcoes": "Elétrica concessionária;Fotovoltaica (solar);Geradores a combustíveis biogênicos; Gerador a combustível fóssil; Geração hidráulica",
     "Condicao": "",
     "Pai": "",
     "ImagemApoio": "",
@@ -3891,12 +3855,12 @@ const ROTEIRO_GERAL = [
   },
   {
     "id": "13",
-    "Secao": "Geral",
-    "Pergunta": "Cite os equipamentos:",
-    "TipoInput": "textarea",
-    "Opcoes": "",
-    "Condicao": "Sim",
-    "Pai": "12",
+    "Secao": "Energia",
+    "Pergunta": "6. Há utilização de equipamentos que consumam combustíveis fósseis?",
+    "TipoInput": "radio",
+    "Opcoes": "Sim;Não",
+    "Condicao": "",
+    "Pai": "",
     "ImagemApoio": "",
     "Local": "",
     "Sublocal": ""
@@ -3904,11 +3868,11 @@ const ROTEIRO_GERAL = [
   {
     "id": "14",
     "Secao": "Energia",
-    "Pergunta": "Qual a principal fonte de energia elétrica da unidade?",
-    "TipoInput": "checkboxGroup",
-    "Opcoes": "Elétrica concessionária;Fotovoltaica (solar);Geradores; Gerador a combustível fóssil; Geração hidráulica",
-    "Condicao": "",
-    "Pai": "",
+    "Pergunta": "6.1. Cite os equipamentos:",
+    "TipoInput": "textarea",
+    "Opcoes": "",
+    "Condicao": "Sim",
+    "Pai": "13",
     "ImagemApoio": "",
     "Local": "",
     "Sublocal": ""
@@ -3916,11 +3880,11 @@ const ROTEIRO_GERAL = [
   {
     "id": "15",
     "Secao": "Energia",
-    "Pergunta": "Evidência fotográfica:",
+    "Pergunta": "6.2. Foto dos equipamentos:",
     "TipoInput": "file",
     "Opcoes": "",
-    "Condicao": "",
-    "Pai": "",
+    "Condicao": "Sim",
+    "Pai": "13",
     "ImagemApoio": "",
     "Local": "",
     "Sublocal": ""
@@ -3928,7 +3892,7 @@ const ROTEIRO_GERAL = [
   {
     "id": "16",
     "Secao": "Geradores",
-    "Pergunta": "Há geradores na unidade?",
+    "Pergunta": "7. Há geradores na unidade?",
     "TipoInput": "radio",
     "Opcoes": "Sim;Não",
     "Condicao": "",
@@ -3940,7 +3904,7 @@ const ROTEIRO_GERAL = [
   {
     "id": "17",
     "Secao": "Geradores",
-    "Pergunta": "Para que são utilizados os geradores?",
+    "Pergunta": "7.1. Para que atividade o gerador é usado?",
     "TipoInput": "textarea",
     "Opcoes": "",
     "Condicao": "Sim",
@@ -3952,7 +3916,7 @@ const ROTEIRO_GERAL = [
   {
     "id": "18",
     "Secao": "Geradores",
-    "Pergunta": "Qual o combustível é utilizado?",
+    "Pergunta": "7.2. Qual tipo de combustível é utilizado?",
     "TipoInput": "checkboxGroup",
     "Opcoes": "Gasolina;Diesel;Etanol",
     "Condicao": "Sim",
@@ -3964,9 +3928,9 @@ const ROTEIRO_GERAL = [
   {
     "id": "19",
     "Secao": "Geradores",
-    "Pergunta": "nº de geradores",
+    "Pergunta": "7.3. Nº de geradores",
     "TipoInput": "radio",
-    "Opcoes": "1;2;3;4;5",
+    "Opcoes": "1;2;3;4",
     "Condicao": "Sim",
     "Pai": "16",
     "ImagemApoio": "",
@@ -3976,7 +3940,7 @@ const ROTEIRO_GERAL = [
   {
     "id": "20",
     "Secao": "Geradores",
-    "Pergunta": "Onde os geradores ficam guardados?",
+    "Pergunta": "7.4. Onde os geradores ficam guardados?",
     "TipoInput": "textarea",
     "Opcoes": "",
     "Condicao": "Sim",
@@ -3988,7 +3952,7 @@ const ROTEIRO_GERAL = [
   {
     "id": "21",
     "Secao": "Geradores",
-    "Pergunta": "Evidência Fotográfica:",
+    "Pergunta": "7.5. Foto do gerador e local de armazenamento:",
     "TipoInput": "file",
     "Opcoes": "",
     "Condicao": "Sim",
@@ -4000,7 +3964,7 @@ const ROTEIRO_GERAL = [
   {
     "id": "22",
     "Secao": "Armazenamento de combustíveis fósseis",
-    "Pergunta": "Há armazenamento de combustível na unidade?",
+    "Pergunta": "8. Há armazenamento de combustível na unidade?",
     "TipoInput": "radio",
     "Opcoes": "Sim;Não",
     "Condicao": "",
@@ -4012,7 +3976,7 @@ const ROTEIRO_GERAL = [
   {
     "id": "23",
     "Secao": "Armazenamento de combustíveis fósseis",
-    "Pergunta": "Volume total armazenado?",
+    "Pergunta": "8.1. Volume total armazenado?",
     "TipoInput": "textarea",
     "Opcoes": "",
     "Condicao": "Sim",
@@ -4024,8 +3988,8 @@ const ROTEIRO_GERAL = [
   {
     "id": "24",
     "Secao": "Armazenamento de combustíveis fósseis",
-    "Pergunta": "Local de armazenamento",
-    "TipoInput": "file",
+    "Pergunta": "8.2. Local de armazenamento",
+    "TipoInput": "textarea",
     "Opcoes": "",
     "Condicao": "Sim",
     "Pai": "22",
@@ -4036,7 +4000,7 @@ const ROTEIRO_GERAL = [
   {
     "id": "25",
     "Secao": "Armazenamento de combustíveis fósseis",
-    "Pergunta": "O combustível é armazenado em recipiente adequado?",
+    "Pergunta": "8.3. O combustível é armazenado em recipiente adequado?",
     "TipoInput": "radio",
     "Opcoes": "Sim;Não",
     "Condicao": "Sim",
@@ -4048,7 +4012,7 @@ const ROTEIRO_GERAL = [
   {
     "id": "26",
     "Secao": "Armazenamento de combustíveis fósseis",
-    "Pergunta": "Há baia de contenção no local de armazenamento de combustíveis?",
+    "Pergunta": "8.4 Há baia de contenção no local de armazenamento de combustíveis?",
     "TipoInput": "radio",
     "Opcoes": "Sim;Não",
     "Condicao": "Sim",
@@ -4060,19 +4024,7 @@ const ROTEIRO_GERAL = [
   {
     "id": "27",
     "Secao": "Armazenamento de combustíveis fósseis",
-    "Pergunta": "Evidência fotográfica:",
-    "TipoInput": "file",
-    "Opcoes": "",
-    "Condicao": "Sim",
-    "Pai": "22",
-    "ImagemApoio": "",
-    "Local": "",
-    "Sublocal": ""
-  },
-  {
-    "id": "28",
-    "Secao": "Armazenamento de combustíveis fósseis",
-    "Pergunta": "O piso do local de armazenamento é impermeavel?",
+    "Pergunta": "8.5. O piso do local de armazenamento é impermeavel?",
     "TipoInput": "radio",
     "Opcoes": "Sim;Não",
     "Condicao": "Sim",
@@ -4082,13 +4034,25 @@ const ROTEIRO_GERAL = [
     "Sublocal": ""
   },
   {
-    "id": "29",
+    "id": "28",
     "Secao": "Armazenamento de combustíveis fósseis",
-    "Pergunta": "Registro fotográfico do piso",
+    "Pergunta": "8.6. Fotos do armazenamento (recipiente e local):",
     "TipoInput": "file",
     "Opcoes": "",
     "Condicao": "Sim",
-    "Pai": "28",
+    "Pai": "22",
+    "ImagemApoio": "",
+    "Local": "",
+    "Sublocal": ""
+  },
+  {
+    "id": "29",
+    "Secao": "Armazenamento de produtos químicos",
+    "Pergunta": "9. Qual o consumo mensal de produto químico na unidade",
+    "TipoInput": "textarea",
+    "Opcoes": "",
+    "Condicao": "",
+    "Pai": "",
     "ImagemApoio": "",
     "Local": "",
     "Sublocal": ""
@@ -4096,7 +4060,7 @@ const ROTEIRO_GERAL = [
   {
     "id": "30",
     "Secao": "Armazenamento de produtos químicos",
-    "Pergunta": "Houve a transferência do tratamento químico da água captada para fora dos limites da Reserva Biológica?",
+    "Pergunta": "10. Há tratamento químico da água na unidade?",
     "TipoInput": "radio",
     "Opcoes": "Sim;Não",
     "Condicao": "",
@@ -4108,7 +4072,7 @@ const ROTEIRO_GERAL = [
   {
     "id": "31",
     "Secao": "Armazenamento de produtos químicos",
-    "Pergunta": "Há tratamento químico da água na unidade?",
+    "Pergunta": "11. Há armazenamento de produtos químicos na unidade?",
     "TipoInput": "radio",
     "Opcoes": "Sim;Não",
     "Condicao": "",
@@ -4120,11 +4084,11 @@ const ROTEIRO_GERAL = [
   {
     "id": "32",
     "Secao": "Armazenamento de produtos químicos",
-    "Pergunta": "Há armazenamento de produtos químicos na unidade?",
-    "TipoInput": "radio",
-    "Opcoes": "Sim;Não",
-    "Condicao": "",
-    "Pai": "",
+    "Pergunta": "11.1. O armazenamento é feito de maneira correta?",
+    "TipoInput": "checkboxGroup",
+    "Opcoes": "1. Armazenamento na própria embalagem do fabricante; 2. Empilhamento máx de 4 bombonas;3. Piso impermeavél;4. Baia de contenção;5. Abrigado do Sol; 6. Local ventilado",
+    "Condicao": "Sim",
+    "Pai": "31",
     "ImagemApoio": "",
     "Local": "",
     "Sublocal": ""
@@ -4132,11 +4096,11 @@ const ROTEIRO_GERAL = [
   {
     "id": "33",
     "Secao": "Armazenamento de produtos químicos",
-    "Pergunta": "O armazenamento é feito de maneira correta?",
-    "TipoInput": "checkboxGroup",
-    "Opcoes": "Empilhamento máx - 4; Piso impermeavél; Baia de contenção; Na própria embalagem; Local ventilado; Abrigado do Sol",
+    "Pergunta": "11.2. Fotos do armazenamento dos produtos químicos",
+    "TipoInput": "file",
+    "Opcoes": "",
     "Condicao": "Sim",
-    "Pai": "32",
+    "Pai": "31",
     "ImagemApoio": "",
     "Local": "",
     "Sublocal": ""
@@ -4144,11 +4108,11 @@ const ROTEIRO_GERAL = [
   {
     "id": "34",
     "Secao": "Armazenamento de produtos químicos",
-    "Pergunta": "Anexe imagem do armazenamento dos produtos químicos",
-    "TipoInput": "file",
+    "Pergunta": "11.3. Qual quantidade de produto é armazenada?",
+    "TipoInput": "textarea",
     "Opcoes": "",
     "Condicao": "Sim",
-    "Pai": "32",
+    "Pai": "31",
     "ImagemApoio": "",
     "Local": "",
     "Sublocal": ""
@@ -4156,11 +4120,11 @@ const ROTEIRO_GERAL = [
   {
     "id": "35",
     "Secao": "Armazenamento de produtos químicos",
-    "Pergunta": "Qual quantidade é armazenada?",
+    "Pergunta": "11.4. Qual material da embalagem do fabricante?",
     "TipoInput": "textarea",
     "Opcoes": "",
     "Condicao": "Sim",
-    "Pai": "32",
+    "Pai": "31",
     "ImagemApoio": "",
     "Local": "",
     "Sublocal": ""
@@ -4168,11 +4132,11 @@ const ROTEIRO_GERAL = [
   {
     "id": "36",
     "Secao": "Armazenamento de produtos químicos",
-    "Pergunta": "Qual material do recipiente",
-    "TipoInput": "textarea",
+    "Pergunta": "11.5. Foto do local de armazenamento",
+    "TipoInput": "file",
     "Opcoes": "",
     "Condicao": "Sim",
-    "Pai": "32",
+    "Pai": "31",
     "ImagemApoio": "",
     "Local": "",
     "Sublocal": ""
@@ -4180,19 +4144,7 @@ const ROTEIRO_GERAL = [
   {
     "id": "37",
     "Secao": "Armazenamento de produtos químicos",
-    "Pergunta": "Evidência Fotográfica do local de armazenamento",
-    "TipoInput": "file",
-    "Opcoes": "",
-    "Condicao": "",
-    "Pai": "32",
-    "ImagemApoio": "",
-    "Local": "",
-    "Sublocal": ""
-  },
-  {
-    "id": "38",
-    "Secao": "Armazenamento de produtos químicos",
-    "Pergunta": "Tipo de cloro utilizado",
+    "Pergunta": "12. Tipo de cloro utilizado",
     "TipoInput": "checkboxGroup",
     "Opcoes": "Cilindro de cloro; Pastilhas de hipoclorito de calcio",
     "Condicao": "",
@@ -4202,9 +4154,21 @@ const ROTEIRO_GERAL = [
     "Sublocal": ""
   },
   {
+    "id": "38",
+    "Secao": "Armazenamento de produtos químicos",
+    "Pergunta": "13. Foto da unidade de cloração",
+    "TipoInput": "file",
+    "Opcoes": "",
+    "Condicao": "",
+    "Pai": "",
+    "ImagemApoio": "",
+    "Local": "",
+    "Sublocal": ""
+  },
+  {
     "id": "39",
     "Secao": "Resíduos Sólidos",
-    "Pergunta": "Há segregação de resíduos recicláveis e não recicláveis?",
+    "Pergunta": "14. Há segregação de resíduos recicláveis e não recicláveis?",
     "TipoInput": "radio",
     "Opcoes": "Sim;Não",
     "Condicao": "",
@@ -4216,7 +4180,7 @@ const ROTEIRO_GERAL = [
   {
     "id": "40",
     "Secao": "Resíduos Sólidos",
-    "Pergunta": "Evidência Fotográfica da segregação de resíduos",
+    "Pergunta": "14.1. Fotos  da segregação de resíduos",
     "TipoInput": "file",
     "Opcoes": "",
     "Condicao": "Sim",
@@ -4228,7 +4192,7 @@ const ROTEIRO_GERAL = [
   {
     "id": "41",
     "Secao": "Resíduos Sólidos",
-    "Pergunta": "Os residuos são acondicionados de forma adequada em contêineres identificados?",
+    "Pergunta": "15. Os residuos são acondicionados de forma adequada em contêineres identificados?",
     "TipoInput": "radio",
     "Opcoes": "Sim;Não",
     "Condicao": "",
@@ -4240,7 +4204,7 @@ const ROTEIRO_GERAL = [
   {
     "id": "42",
     "Secao": "Resíduos Sólidos",
-    "Pergunta": "Evidência Fotográfica dos contêineres",
+    "Pergunta": "15.1. Foto dos contêineres",
     "TipoInput": "file",
     "Opcoes": "",
     "Condicao": "Sim",
@@ -4252,7 +4216,7 @@ const ROTEIRO_GERAL = [
   {
     "id": "43",
     "Secao": "Resíduos Sólidos",
-    "Pergunta": "Os residuos gerados são quantificados e seus pesos registrados?",
+    "Pergunta": "16. Os residuos gerados são quantificados e seus pesos registrados?",
     "TipoInput": "radio",
     "Opcoes": "Sim;Não",
     "Condicao": "",
@@ -4264,7 +4228,7 @@ const ROTEIRO_GERAL = [
   {
     "id": "44",
     "Secao": "Resíduos Sólidos",
-    "Pergunta": "Evidência Fotogáfica da quantificação dos resíduos",
+    "Pergunta": "16.1. Foto da quantificação dos resíduos",
     "TipoInput": "file",
     "Opcoes": "",
     "Condicao": "Sim",
@@ -4276,9 +4240,9 @@ const ROTEIRO_GERAL = [
   {
     "id": "45",
     "Secao": "Resíduos Sólidos",
-    "Pergunta": "Anexo fotográfico do armazenamento dos resíduos até sua disposição final",
-    "TipoInput": "file",
-    "Opcoes": "",
+    "Pergunta": "17. Esta unidade é atendida pelo sistema público de coleta de resíduos?",
+    "TipoInput": "radio",
+    "Opcoes": "Sim;Não",
     "Condicao": "",
     "Pai": "",
     "ImagemApoio": "",
@@ -4288,9 +4252,9 @@ const ROTEIRO_GERAL = [
   {
     "id": "46",
     "Secao": "Resíduos Sólidos",
-    "Pergunta": "Esta unidade é atendida pelo sistema público de coleta de resíduos?",
-    "TipoInput": "radio",
-    "Opcoes": "Sim;Não",
+    "Pergunta": "18. Como é realizada a disposição final dos resíduos sólidos não recicláveis gerados?",
+    "TipoInput": "textarea",
+    "Opcoes": "",
     "Condicao": "",
     "Pai": "",
     "ImagemApoio": "",
@@ -4300,9 +4264,9 @@ const ROTEIRO_GERAL = [
   {
     "id": "47",
     "Secao": "Resíduos Sólidos",
-    "Pergunta": "Como é realizada a disposição final dos resíduos sólidos não recicláveis gerados?",
-    "TipoInput": "textarea",
-    "Opcoes": "",
+    "Pergunta": "19. Foi verificado algum indício de queima de resíduos sólidos na unidade?",
+    "TipoInput": "radio",
+    "Opcoes": "Sim;Não",
     "Condicao": "",
     "Pai": "",
     "ImagemApoio": "",
@@ -4312,11 +4276,11 @@ const ROTEIRO_GERAL = [
   {
     "id": "48",
     "Secao": "Resíduos Sólidos",
-    "Pergunta": "Foi verificado algum indício de queima de resíduos sólidos na unidade?",
-    "TipoInput": "radio",
-    "Opcoes": "Sim;Não",
-    "Condicao": "",
-    "Pai": "",
+    "Pergunta": "19.1. Evidência de queima de residuos",
+    "TipoInput": "file",
+    "Opcoes": "",
+    "Condicao": "Sim",
+    "Pai": "47",
     "ImagemApoio": "",
     "Local": "",
     "Sublocal": ""
@@ -4324,19 +4288,7 @@ const ROTEIRO_GERAL = [
   {
     "id": "49",
     "Secao": "Resíduos Sólidos",
-    "Pergunta": "Evidência de queima de residuos",
-    "TipoInput": "file",
-    "Opcoes": "",
-    "Condicao": "Sim",
-    "Pai": "48",
-    "ImagemApoio": "",
-    "Local": "",
-    "Sublocal": ""
-  },
-  {
-    "id": "50",
-    "Secao": "Resíduos Sólidos",
-    "Pergunta": "Há geração de resíduos perigosos na unidade?",
+    "Pergunta": "20. Há geração de resíduos perigosos na unidade?",
     "TipoInput": "checkboxGroup",
     "Opcoes": "Lâmpadas fluorescentes;Pilhas e baterias;Óleo lubrificante usado;Tintas;Outros",
     "Condicao": "",
@@ -4346,21 +4298,21 @@ const ROTEIRO_GERAL = [
     "Sublocal": ""
   },
   {
-    "id": "51",
+    "id": "50",
     "Secao": "Resíduos Sólidos",
-    "Pergunta": "Se outros, Quais?",
+    "Pergunta": "20.1. Se outros, Quais?",
     "TipoInput": "textarea",
     "Opcoes": "",
     "Condicao": "Outros",
-    "Pai": "50",
+    "Pai": "49",
     "ImagemApoio": "",
     "Local": "",
     "Sublocal": ""
   },
   {
-    "id": "52",
+    "id": "51",
     "Secao": "Resíduos Sólidos",
-    "Pergunta": "Como é feito o descarte dos resíduos perigosos?",
+    "Pergunta": "20.2. Como é feito o descarte dos resíduos perigosos?",
     "TipoInput": "textarea",
     "Opcoes": "",
     "Condicao": "",
@@ -4370,9 +4322,9 @@ const ROTEIRO_GERAL = [
     "Sublocal": ""
   },
   {
-    "id": "53",
+    "id": "52",
     "Secao": "Resíduos Sólidos",
-    "Pergunta": "É possível identificar resíduos dispostos inadequadamente pelo terreno da unidade?",
+    "Pergunta": "21. É possível identificar resíduos dispostos inadequadamente pelo terreno da unidade?",
     "TipoInput": "checkboxGroup",
     "Opcoes": "Entulhos e res. de obras; Sucatas/ bens inservíveis; Lixo comum; Outros",
     "Condicao": "",
@@ -4382,13 +4334,25 @@ const ROTEIRO_GERAL = [
     "Sublocal": ""
   },
   {
-    "id": "54",
+    "id": "53",
     "Secao": "Resíduos Sólidos",
-    "Pergunta": "Caso outros, quais?",
+    "Pergunta": "21.1. Caso outros, quais?",
     "TipoInput": "textarea",
     "Opcoes": "",
     "Condicao": "Outros",
-    "Pai": "53",
+    "Pai": "52",
+    "ImagemApoio": "",
+    "Local": "",
+    "Sublocal": ""
+  },
+  {
+    "id": "54",
+    "Secao": "Resíduos Sólidos",
+    "Pergunta": "21.2. Registro fotográfico de resíduos dispostos inadequadamente",
+    "TipoInput": "file",
+    "Opcoes": "",
+    "Condicao": "Sim",
+    "Pai": "52",
     "ImagemApoio": "",
     "Local": "",
     "Sublocal": ""
@@ -4396,19 +4360,7 @@ const ROTEIRO_GERAL = [
   {
     "id": "55",
     "Secao": "Resíduos Sólidos",
-    "Pergunta": "Registro fotográfico de resíduos dispostos inadequadamente",
-    "TipoInput": "file",
-    "Opcoes": "",
-    "Condicao": "Sim",
-    "Pai": "53",
-    "ImagemApoio": "",
-    "Local": "",
-    "Sublocal": ""
-  },
-  {
-    "id": "56",
-    "Secao": "Resíduos Sólidos",
-    "Pergunta": "Há emissão de MTR para transporte de resíduos",
+    "Pergunta": "22. Há emissão de MTR para transporte de resíduos",
     "TipoInput": "radio",
     "Opcoes": "Sim;Não",
     "Condicao": "",
@@ -4416,13 +4368,25 @@ const ROTEIRO_GERAL = [
     "ImagemApoio": "",
     "Local": "",
     "Sublocal": ""
+  },
+  {
+    "id": "56",
+    "Secao": "Resíduos Sólidos",
+    "Pergunta": "23. Anexo fotográfico do armazenamento dos resíduos até sua disposição final",
+    "TipoInput": "file",
+    "Opcoes": "",
+    "Condicao": "",
+    "Pai": "",
+    "ImagemApoio": "",
+    "Local": "",
+    "Sublocal": ""
   }
 ];
-const ROTEIRO_AA = [
+window.ROTEIRO_AA = [
   {
     "id": "aa_01",
     "Secao": "Identificação",
-    "Pergunta": "Local exato",
+    "Pergunta": "1. Local exato",
     "TipoInput": "textarea",
     "Opcoes": "",
     "Condicao": "",
@@ -4434,7 +4398,7 @@ const ROTEIRO_AA = [
   {
     "id": "aa_02",
     "Secao": "Identificação",
-    "Pergunta": "Data",
+    "Pergunta": "2. Data",
     "TipoInput": "date",
     "Opcoes": "",
     "Condicao": "",
@@ -4446,7 +4410,7 @@ const ROTEIRO_AA = [
   {
     "id": "aa_03",
     "Secao": "Identificação",
-    "Pergunta": "Hora",
+    "Pergunta": "3. Hora (aproximada)",
     "TipoInput": "time",
     "Opcoes": "",
     "Condicao": "",
@@ -4458,9 +4422,9 @@ const ROTEIRO_AA = [
   {
     "id": "aa_04",
     "Secao": "Identificação",
-    "Pergunta": "Tipo de acidente",
+    "Pergunta": "4. Tipo de acidente",
     "TipoInput": "checkboxGroup",
-    "Opcoes": "Vazamento de óleo;Rompimento;Incêndio;Outro",
+    "Opcoes": "1. Vazamento ou derramamento de produto químico, combustível ou óleo;2. Explosão ou incêndio; 3. Rompimento de barragem;4. Contaminação do manancial;Outro",
     "Condicao": "",
     "Pai": "",
     "ImagemApoio": "",
@@ -4470,7 +4434,7 @@ const ROTEIRO_AA = [
   {
     "id": "aa_05",
     "Secao": "Identificação",
-    "Pergunta": "Se outro, qual?",
+    "Pergunta": "4.1. Se outro, qual?",
     "TipoInput": "textarea",
     "Opcoes": "",
     "Condicao": "Outro",
@@ -4482,7 +4446,7 @@ const ROTEIRO_AA = [
   {
     "id": "aa_06",
     "Secao": "Descrição do Acidente",
-    "Pergunta": "Resumo do ocorrido",
+    "Pergunta": "5. Resumo do ocorrido",
     "TipoInput": "textarea",
     "Opcoes": "",
     "Condicao": "",
@@ -4494,7 +4458,7 @@ const ROTEIRO_AA = [
   {
     "id": "aa_07",
     "Secao": "Descrição do Acidente",
-    "Pergunta": "Origem e causa provável",
+    "Pergunta": "6. Origem e causa provável",
     "TipoInput": "textarea",
     "Opcoes": "",
     "Condicao": "",
@@ -4506,7 +4470,7 @@ const ROTEIRO_AA = [
   {
     "id": "aa_08",
     "Secao": "Descrição do Acidente",
-    "Pergunta": "Produtos e substâncias envolvidas",
+    "Pergunta": "7. Produtos e substâncias envolvidas",
     "TipoInput": "textarea",
     "Opcoes": "",
     "Condicao": "",
@@ -4518,7 +4482,7 @@ const ROTEIRO_AA = [
   {
     "id": "aa_09",
     "Secao": "Descrição do Acidente",
-    "Pergunta": "Condições meteorológicas no momento",
+    "Pergunta": "8. Condições meteorológicas no momento",
     "TipoInput": "checkboxGroup",
     "Opcoes": "Tempo bom;Chuva;Vento",
     "Condicao": "",
@@ -4530,7 +4494,7 @@ const ROTEIRO_AA = [
   {
     "id": "aa_10",
     "Secao": "Impactos Ambientais Identificados",
-    "Pergunta": "Meio afetado",
+    "Pergunta": "9. Meio afetado",
     "TipoInput": "checkboxGroup",
     "Opcoes": "Solo;Água;Ar;Flora;Fauna",
     "Condicao": "",
@@ -4542,7 +4506,7 @@ const ROTEIRO_AA = [
   {
     "id": "aa_11",
     "Secao": "Impactos Ambientais Identificados",
-    "Pergunta": "Extensão da área afetada",
+    "Pergunta": "10. Extensão da área afetada",
     "TipoInput": "textarea",
     "Opcoes": "",
     "Condicao": "",
@@ -4554,7 +4518,7 @@ const ROTEIRO_AA = [
   {
     "id": "aa_12",
     "Secao": "Impactos Ambientais Identificados",
-    "Pergunta": "Houve riscos à saúde humana?",
+    "Pergunta": "11. Houve riscos à saúde humana?",
     "TipoInput": "radio",
     "Opcoes": "Sim;Não",
     "Condicao": "",
@@ -4566,11 +4530,11 @@ const ROTEIRO_AA = [
   {
     "id": "aa_13",
     "Secao": "Impactos Ambientais Identificados",
-    "Pergunta": "Quais riscos",
+    "Pergunta": "11.1. Quais riscos",
     "TipoInput": "textarea",
     "Opcoes": "",
     "Condicao": "Sim",
-    "Pai": "aa_11",
+    "Pai": "aa_12",
     "ImagemApoio": "",
     "Local": "",
     "Sublocal": ""
@@ -4578,9 +4542,9 @@ const ROTEIRO_AA = [
   {
     "id": "aa_14",
     "Secao": "Impactos Ambientais Identificados",
-    "Pergunta": "Efeitos visíveis",
+    "Pergunta": "12. Efeitos visíveis",
     "TipoInput": "checkboxGroup",
-    "Opcoes": "Contaminação de rios;Mortandade de animais;Contaminação do solo;Fumaça tóxica;Outro",
+    "Opcoes": "Contaminação de rios;Montante de animais;Contaminação do solo;Fumaça tóxica;Outro",
     "Condicao": "",
     "Pai": "",
     "ImagemApoio": "",
@@ -4590,7 +4554,7 @@ const ROTEIRO_AA = [
   {
     "id": "aa_15",
     "Secao": "Impactos Ambientais Identificados",
-    "Pergunta": "Se outro, qual?",
+    "Pergunta": "12.1. Se outro, qual?",
     "TipoInput": "textarea",
     "Opcoes": "",
     "Condicao": "Outro",
@@ -4602,7 +4566,7 @@ const ROTEIRO_AA = [
   {
     "id": "aa_16",
     "Secao": "Ações Imediatas",
-    "Pergunta": "Medidas emergenciais adotadas",
+    "Pergunta": "13. Medidas emergenciais adotadas",
     "TipoInput": "textarea",
     "Opcoes": "",
     "Condicao": "",
@@ -4614,7 +4578,7 @@ const ROTEIRO_AA = [
   {
     "id": "aa_17",
     "Secao": "Ações Imediatas",
-    "Pergunta": "Ações de contenção do dano",
+    "Pergunta": "14. Ações de contenção do dano",
     "TipoInput": "textarea",
     "Opcoes": "",
     "Condicao": "",
@@ -4625,10 +4589,10 @@ const ROTEIRO_AA = [
   },
   {
     "id": "aa_18",
-    "Secao": "Ações Imediatas",
-    "Pergunta": "Órgão responsável pela contenção",
+    "Secao": "Comunicação e Notificação",
+    "Pergunta": "15. Órgãos notificados",
     "TipoInput": "checkboxGroup",
-    "Opcoes": "CEDAE - GLA;CEDAE - DSG;IBAMA;ICMBIO;Outro",
+    "Opcoes": "CEDAE-GLA; CEDAE-DSG; IBAMA; ICMBio; Outro",
     "Condicao": "",
     "Pai": "",
     "ImagemApoio": "",
@@ -4637,8 +4601,8 @@ const ROTEIRO_AA = [
   },
   {
     "id": "aa_19",
-    "Secao": "Ações Imediatas",
-    "Pergunta": "Se outro, qual?",
+    "Secao": "Comunicação e Notificação",
+    "Pergunta": "15.1 Caso outro, qual?",
     "TipoInput": "textarea",
     "Opcoes": "",
     "Condicao": "Outro",
@@ -4650,9 +4614,9 @@ const ROTEIRO_AA = [
   {
     "id": "aa_20",
     "Secao": "Comunicação e Notificação",
-    "Pergunta": "Foi feita comunicação ao órgão competente?",
-    "TipoInput": "radio",
-    "Opcoes": "Sim;Não",
+    "Pergunta": "16. Órgão responsável pela contenção",
+    "TipoInput": "textarea",
+    "Opcoes": "",
     "Condicao": "",
     "Pai": "",
     "ImagemApoio": "",
@@ -4662,7 +4626,7 @@ const ROTEIRO_AA = [
   {
     "id": "aa_21",
     "Secao": "Relatório Fotográfico",
-    "Pergunta": "Foto",
+    "Pergunta": "17. Foto",
     "TipoInput": "file",
     "Opcoes": "",
     "Condicao": "",
@@ -4674,7 +4638,7 @@ const ROTEIRO_AA = [
   {
     "id": "aa_22",
     "Secao": "Relatório Fotográfico",
-    "Pergunta": "Descrição da foto",
+    "Pergunta": "18. Descrição da foto",
     "TipoInput": "textarea",
     "Opcoes": "",
     "Condicao": "",
@@ -4684,8 +4648,3 @@ const ROTEIRO_AA = [
     "Sublocal": ""
   }
 ];
-const ROTEIROS = {
-  geral: ROTEIRO_GERAL,
-  pge:   ROTEIRO_PGE,
-  aa:    ROTEIRO_AA
-};

@@ -1,33 +1,35 @@
 {
-  "name": "CEDAE – Supervisão Ambiental",
-  "short_name": "Supervisão Ambiental",
-  "description": "Aplicativo técnico para registro de visitas de supervisão ambiental com suporte offline.",
-  "start_url": "/pwa_modular/index.html",
-  "scope": "/pwa_modular/",
+  "name": "Supervisão Ambiental CEDAE",
+  "short_name": "DMA",
+  "description": "Coleta de dados offline para vistorias técnicas da DMA.",
+  "start_url": "index.html",
+  "scope": ".",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#003366",
-  "orientation": "portrait-primary",
+  "orientation": "portrait",
+  "background_color": "#0C3C78",
+  "theme_color": "#0C3C78",
+  "id": "/com.cedae.supervisao.ambiental",
   "icons": [
     {
-      "src": "/pwa_modular/icon-192.png",
+      "src": "icon.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/pwa_modular/icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "/pwa_modular/icon-maskable.png",
+      "src": "icon.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
     }
+  ],
+  "screenshots": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Tela Inicial de Vistoria"
+    }
   ]
-  
- 
 }
